@@ -1,0 +1,13 @@
+chemistry,vintage,model,Tstar_V2H_floor55,Tstar_V2H_floor40,dfade45_floor55,dfade45_floor40
+LFP,new,Lfp_Gr_250AhPrismatic,30.9,37.8,-1.6170655438413561,-1.2345078230758126
+LFP,old,Lfp_Gr_SonyMurata3Ah_Battery,helps at all T (25-45),helps at all T (25-45),-0.9778227214004005,-0.6612548578778465
+NCA,new,NCA_GrSi_SonyMurata2p5Ah_Battery,harms at all T (25-45),harms at all T (25-45),1.216160147800906,0.2120712467810435
+NCA,old,Nca_Gr_Panasonic3Ah_Battery,helps at all T (25-45),helps at all T (25-45),-4.010556964158027,-4.084231437895035
+NMC,new,NMC_Gr_50Ah_B1,helps at all T (25-45),helps at all T (25-45),-6.05817865363786,-5.877282216599696
+NMC,new,NMC_Gr_50Ah_B2,helps at all T (25-45),helps at all T (25-45),-3.6633256715273284,-4.359198567527688
+NMC,new,NMC_Gr_75Ah_A,33.8,41.3,-8.67979924603188,-4.226317839347168
+NMC,new,Nmc622_Gr_DENSO50Ah_Battery,harms at all T (25-45),harms at all T (25-45),2.4518885947331874,5.977498835150207
+NMC,new,Nmc811_GrSi_LGM50_5Ah_Battery,35.1,40.8,-1.815080001259517,-0.9007327961438278
+NMC,new,Nmc811_GrSi_LGMJ1_4Ah_Battery,43.2,harms at all T (25-45),-0.09708100375863182,1.1149870664967239
+NMC,old,Nmc111_Gr_Kokam75Ah_Battery,helps at all T (25-45),helps at all T (25-45),-12.061442094250399,-10.606191150164747
+NMC,old,Nmc111_Gr_Sanyo2Ah_Battery,28.3,39.1,-10.723382516741552,-6.406605009483457
